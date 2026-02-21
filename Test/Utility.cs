@@ -10,5 +10,10 @@ namespace Test
         {
             return a + b;
         }
+
+        public static int Calcsum(int a , int b , int c)
+        {
+            return a + b + c;
+        }
     }
 }
